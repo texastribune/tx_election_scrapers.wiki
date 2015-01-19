@@ -1,4 +1,4 @@
-Example
+Here's an example of the scraper output of the Secretary of State's HTML looks like for one race, the real-time results of the 2014 Texas General Election for US Senate. You can recreate it yourself if you run the example bash commands inside the repo. If you run it from the command-line, the output is JSON. If you run it as a Python module, the output is Python.
 
 ## HTML example
 
@@ -113,6 +113,10 @@ $ cat support/rs-2014_general.htm | serialize_statewide
 ```
 
 ## Structuring the data
+
+```bash
+$ cat support/rs-2014_general.htm | serialize_statewide | interpret_statewide --indent=2
+```
 
 ```json
 {
